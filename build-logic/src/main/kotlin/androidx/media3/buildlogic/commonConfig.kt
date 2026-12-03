@@ -29,6 +29,7 @@ import org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtension
 fun Project.configureCommonConfig(android: CommonExtension, libs: VersionCatalog) {
   android.apply {
     compileSdk = libs.findVersion("compileSdkVersion").get().requiredVersion.toInt()
+    ndkVersion = "27.2.12479018"
 
     defaultConfig.apply {
       minSdk = libs.findVersion("minSdkVersion").get().requiredVersion.toInt()
